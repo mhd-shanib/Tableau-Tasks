@@ -14,7 +14,7 @@ These tasks helped me develop practical skills in Tableau and understand how to 
 
 **Dataset:** Sample Superstore
 
-**File:** `01-Superstore-Data-Analysis.twb`
+**File:** `Task 1-Superstore-Data-Analysis.twb`
 
 #### Task Overview
 
@@ -46,7 +46,7 @@ Analyzed the Sample Superstore dataset using Tableau to understand sales perform
 
 **Dataset:** Retail Sales Data
 
-**File:** `02-Retail-Sales-Assessment.twb`
+**File:** `Task 2-Retail-Sales-Assessment.twb`
 
 #### Task Overview
 
@@ -81,7 +81,7 @@ Analyzed retail sales data to understand sales performance, discount categories,
 
 **Dataset:** Sample Superstore
 
-**File:** `03-Sales-Performance-Dashboard.twb`
+**File:** `Task 3-Sales-Performance-Dashboard.twb`
 
 #### Task Overview
 
@@ -114,7 +114,7 @@ Developed a Tableau dashboard to analyze sales performance across countries, pro
 
 **Dataset:** Restaurant Operations Data
 
-**File:** `04-Restaurant-Operations-Dashboard.twb`
+**File:** `Task 4-Restaurant-Operations-Dashboard.twb`
 
 #### Task Overview
 
@@ -160,7 +160,7 @@ Analyzed restaurant operational data using Tableau to understand sales performan
 
 **Dataset:** Retail Sales Data
 
-**File:** `05-Retail-Sales-Analysis.twb`
+**File:** `Task 5-Retail-Sales-Analysis.twb`
 
 #### Task Overview
 
