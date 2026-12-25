@@ -1,4 +1,4 @@
-# Tableau-Projects
+# Tableau-Tasks
 
 ## Project Overview
 
@@ -8,7 +8,7 @@ The projects focus on data analysis, calculated fields, sales performance, retai
 
 These tasks helped me develop practical skills in Tableau and understand how to transform raw datasets into meaningful business insights through data visualization and reporting.
 
-## Project Tasks
+## Tasks
 
 ### Task 1 – Superstore Data Analysis
 
@@ -16,7 +16,7 @@ These tasks helped me develop practical skills in Tableau and understand how to 
 
 **File:** `01-Superstore-Data-Analysis.twb`
 
-#### Project Overview
+#### Task Overview
 
 Analyzed the Sample Superstore dataset using Tableau to understand sales performance, profitability, customer behavior, and regional business performance.
 
@@ -48,7 +48,7 @@ Analyzed the Sample Superstore dataset using Tableau to understand sales perform
 
 **File:** `02-Retail-Sales-Assessment.twb`
 
-#### Project Overview
+#### Task Overview
 
 Analyzed retail sales data to understand sales performance, discount categories, order sizes, and profitability.
 
@@ -83,7 +83,7 @@ Analyzed retail sales data to understand sales performance, discount categories,
 
 **File:** `03-Sales-Performance-Dashboard.twb`
 
-#### Project Overview
+#### Task Overview
 
 Developed a Tableau dashboard to analyze sales performance across countries, product subcategories, and time periods.
 
@@ -116,7 +116,7 @@ Developed a Tableau dashboard to analyze sales performance across countries, pro
 
 **File:** `04-Restaurant-Operations-Dashboard.twb`
 
-#### Project Overview
+#### Task Overview
 
 Analyzed restaurant operational data using Tableau to understand sales performance, menu profitability, customer types, and discount impact.
 
@@ -162,7 +162,7 @@ Analyzed restaurant operational data using Tableau to understand sales performan
 
 **File:** `05-Retail-Sales-Analysis.twb`
 
-#### Project Overview
+#### Task Overview
 
 This is an additional copy of the Retail Sales Assessment workbook, containing the same 13 worksheets and calculated fields.
 
